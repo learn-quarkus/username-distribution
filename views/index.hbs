@@ -1,6 +1,6 @@
 <div class="container text-center mx-auto">
   <div class="flex items-center">
-    <img class="logo" src="/images/logo.jpg"/>
+    <img class="logo" src="/images/logo.png"/>
     <h1 class="text-center text-2xl">{{title}}</h1>
   </div>
   <hr class="pb-6">
@@ -8,7 +8,7 @@
   <div class="flex flex-row">
     {{!-- Credentials section --}}
     <div class="flex-1 flex-grow mx-4 text-left rounded shadow-md" id="credentials">
-      <h3 class="text-2xl p-2 pl-4 text-white bg-red-700 rounded-t">Credentials for {{email}}</h3>
+      <h3 class="text-2xl p-2 pl-4 text-white bg-blue-700 rounded-t">Credentials for {{email}}</h3>
       <div class="p-4 pt-2 rounded-b">
         <h4 class="text-xl text-gray-700 mt-2">
           Username
@@ -27,7 +27,7 @@
 
     {{!-- Modules section --}}
     <div class="flex-1 flex-grow mx-4 text-left rounded shadow-md" id="modules">
-      <h3 class="text-2xl p-2 pl-4 text-white bg-red-700 rounded-t">Modules</h3>
+      <h3 class="text-2xl p-2 pl-4 text-white bg-blue-700 rounded-t">Modules</h3>
       <div class="p-4 pt-2 rounded-b">
         {{#each modules}}
           {{#if @index}}
